@@ -2,7 +2,7 @@
 
 Bachelor of Economics (Econometrics and Finance) at UNSW Sydney. I build small, honest tools and write-ups that put real numbers behind finance questions.
 
-Looking for 2027 graduate roles in **economics consulting, corporate finance and advisory** in Sydney.
+
 
 ## Projects
 
