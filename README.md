@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Aneeq
 
-<!--
-**aneeq17/aneeq17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bachelor of Economics (Econometrics and Finance) at UNSW Sydney. I build small, honest tools and write-ups that put real numbers behind finance questions.
 
-Here are some ideas to get you started:
+Looking for 2027 graduate roles in **economics consulting, corporate finance and advisory** in Sydney.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+**[ASX Valuation Screener](https://github.com/aneeq17/asx-valuation-screener)** · [live app](https://asx-valuation-screener-fhdyyjedou69fhchwtvgrj.streamlit.app/)
+Values ASX stocks with a DCF, EV/EBITDA and justified P/B for banks, then compares fair value to the share price. Python, Streamlit, Yahoo Finance data.
+
+**[What Shariah investing costs on the ASX](https://github.com/aneeq17/asx-shariah-vs-conventional)** · [read it](https://aneeq17.github.io/asx-shariah-vs-conventional/)
+Compares the S&P/ASX 200 Shariah index with the ASX 200 on returns, volatility, Sharpe ratios and valuation multiples.
+
+## Skills
+
+Python (pandas, Streamlit) · Excel financial modelling · Econometrics (regression, causal inference, machine learning) · Data visualisation
+
+Based in Sydney, Australia.
